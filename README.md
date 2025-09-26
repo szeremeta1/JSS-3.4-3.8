@@ -1,6 +1,6 @@
 # JSS 3.4-3.8 Exercises
 
-This repository contains two small Java exercises that focus on stack usage and string manipulation.
+This repository contains two small Java exercises from [Java Software Structures: Designing and Using Data Structures (Fourth Edition) by John Lewis and Joseph Chase]([url](https://www.pearson.com/en-us/pearsonplus/p/9780137618019?srsltid=AfmBOor2yjJy6aAno5x5Omi5Ek-0ByMAr3hFARf0OBqq4dEc0HGoOVnc)) that focus on stack usage and string manipulation.
 
 ## Contents
 - `DropOutStack.java`: A generic stack implementation that keeps a fixed number of the most recent elements by dropping the oldest when capacity is reached.
